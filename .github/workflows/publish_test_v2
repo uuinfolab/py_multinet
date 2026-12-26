@@ -1,4 +1,4 @@
-name: build package and upload to TestPyPI
+name: build package and upload to TestPyPI (v2)
 
 on: [workflow_dispatch]
 
