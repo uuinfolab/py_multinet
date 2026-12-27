@@ -77,7 +77,7 @@ jobs:
       - build_sdist
       - build_wheels
     runs-on: ubuntu-latest
-    environment: release-test
+    environment: release
     permissions:
       id-token: write
 
